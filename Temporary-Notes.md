@@ -1,5 +1,3 @@
-Reinforcement Learning with Human Feedback.
-
 Reinforcement Learning
 
 The goal of RL is to select a policy that maximizes the expected reward when the agent acts according to it.
@@ -14,3 +12,7 @@ The goal of RL is to select a policy that maximizes the expected reward when the
 > e.g. the LLM’s probability distribution over possible next tokens given the context.
 - Reward: the feedback signal telling the agent how good/bad an action was.
 > e.g. a reward model (trained on human preferences) scoring the generated output.
+
+Reinforcement Learning with Human Feedback
+
+How to define a reward model from human feedback?
