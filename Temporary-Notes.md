@@ -1,6 +1,9 @@
 Reinforcement Learning with Human Feedback.
 
 Reinforcement Learning
+
+The goal of RL is to select a policy that maximizes the expected reward when the agent acts according to it.
+
 - Agent: the entity that makes decisions in an environment.
 > e.g. the LLM itself.
 - State: the state of the environment that the agent observes.
